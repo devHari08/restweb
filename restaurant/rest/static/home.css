@@ -1,0 +1,22 @@
+footer {
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  position: fixed;
+  background-color: #2d472c;
+  color: #ffffff;
+  text-align: center;
+}
+
+.header {
+  top: 0;
+  right: 0;
+  position: fixed;
+  display: flex;
+  gap: 100px;
+  padding-top: 14px;
+  padding-bottom: 14px;
+  padding-left: 35px;
+  padding-right: 35px;
+  background: linear-gradient(90deg, #4b7f3a, #82b366);
+}
